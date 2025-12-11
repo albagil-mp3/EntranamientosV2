@@ -1,0 +1,16 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <!-- Pesa simple: dos discos y barra -->
+    <path
+        android:fillColor="#FF757575"
+        android:pathData="M4,10 h2 v4 h-2 z"/>
+    <path
+        android:fillColor="#FF757575"
+        android:pathData="M18,10 h2 v4 h-2 z"/>
+    <path
+        android:fillColor="#FF2196F3"
+        android:pathData="M6,11 h12 v2 h-12 z"/>
+</vector>
